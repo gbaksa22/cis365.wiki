@@ -1,6 +1,14 @@
 ## Clone
 `git clone <repository-url>`
 
+To find the repository URL in GitHub, follow these steps:
+
+1. Go to the **main page** of your repository on GitHub.
+2. At the top of the page, right next to the repository name, you’ll see a **green "Code" button**.
+3. Click the **"Code"** button, and a dropdown will appear showing the repository URL.
+   - You can choose between **HTTPS**, **SSH**, or **GitHub CLI** formats.
+4. Copy the URL from there to use for cloning or other Git operations.
+
 Copies a remote repository to your local machine.
 ## Pull
 `git pull`
