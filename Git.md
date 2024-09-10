@@ -6,11 +6,11 @@ Copies a remote repository to your local machine.
 `git pull`
 
 Fetches the latest changes from the remote repository and merges them into your current branch.
-## Checkout Development Branch
+## Checkout Existing Branch
 `git checkout branch-name`
 
 Switches to existing branch.
-## Checkout Feature Branch
+## Checkout New Branch
 `git checkout -b branch-name`
 
 Creates and switches to a new branch based on the current branch.
