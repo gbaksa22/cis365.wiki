@@ -7,13 +7,13 @@ Copies a remote repository to your local machine.
 
 Fetches the latest changes from the remote repository and merges them into your current branch.
 ## Checkout Development Branch
-`git checkout dev`
+`git checkout branch-name`
 
-Switches to the dev branch.
+Switches to existing branch.
 ## Checkout Feature Branch
-`git checkout -b feature/branch-name`
+`git checkout -b branch-name`
 
-Creates and switches to a new feature branch based on the current branch.
+Creates and switches to a new branch based on the current branch.
 ## Add
 `git add .`
 
