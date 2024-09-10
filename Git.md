@@ -34,4 +34,11 @@ Pushes your local commits to the remote repository for the specified branch.
 `git push --set-upstream origin <branch-name>`
 
 For first time pushing from a new branch, will need to run this to create and link the local branch to the remote repository.
-## Pull Request
+## Merge
+`git checkout main`
+
+First ensure you are on the main branch.
+
+`git merge branch-name`
+
+Merge your changes to the main branch.
