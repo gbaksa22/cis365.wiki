@@ -1,4 +1,3 @@
-# Git
 ## Clone
 `git clone <repository-url>`
 
